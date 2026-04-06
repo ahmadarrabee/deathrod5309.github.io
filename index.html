@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaSol | Solar Desalination Solutions</title>
+  <meta name="description" content="AquaSol develops solar-powered desalination pods for coastal and water-scarce communities." />
+  <style>
+    :root{
+      --navy:#082a43; --deep:#0e4f7d; --blue:#1686c9; --cyan:#57d0ea; --gold:#ffd155;
+      --text:#12324a; --muted:#5f7b92; --line:#dcecf5; --bg:#f7fcff;
+      --shadow:0 18px 50px rgba(8,42,67,.12); --radius:26px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Arial,sans-serif;background:linear-gradient(180deg,#f7fcff 0%,#eef8fd 100%);color:var(--text);line-height:1.55}
+    .container{width:min(1160px,calc(100% - 32px));margin:0 auto}
+    .hero{position:relative;overflow:hidden;color:#fff;background:
+      radial-gradient(circle at 15% 20%,rgba(255,255,255,.18),transparent 22%),
+      radial-gradient(circle at 80% 14%,rgba(255,255,255,.18),transparent 20%),
+      linear-gradient(180deg,#07253d 0%,#0f5584 52%,#53cde8 100%)}
+    .nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(8,42,67,.2);border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px}
+    .brand{display:flex;gap:14px;align-items:center;text-decoration:none;color:#fff}
+    .brand-mark{width:50px;height:50px;border-radius:18px;background:linear-gradient(180deg,#8beaff,#0f6da8);position:relative;overflow:hidden;box-shadow:inset 0 2px 8px rgba(255,255,255,.4),0 8px 24px rgba(5,30,48,.24)}
+    .brand-mark:before{content:"";position:absolute;width:20px;height:20px;right:8px;top:8px;border-radius:50%;background:#ffd155}
+    .brand-mark:after{content:"";position:absolute;inset:auto -5px -8px -5px;height:26px;background:linear-gradient(180deg,#124a78,#0a3556);border-top-left-radius:50% 100%;border-top-right-radius:50% 100%}
+    .brand-name{font-weight:900;font-size:30px;letter-spacing:-.04em}.brand-name span{color:var(--gold)}
+    .brand-tag{font-size:13px;color:rgba(255,255,255,.8)}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+    .nav-links a{text-decoration:none;color:rgba(255,255,255,.92)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 0 110px}
+    .eyebrow{display:inline-flex;padding:9px 15px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,78px);line-height:.95;letter-spacing:-.055em;margin:16px 0 18px;max-width:780px}
+    .lead{font-size:clamp(18px,2.4vw,22px);color:rgba(255,255,255,.93);max-width:650px;margin-bottom:26px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:18px;padding:15px 22px;text-decoration:none;font-weight:800}
+    .btn-primary{background:#fff;color:var(--navy);box-shadow:0 14px 28px rgba(10,38,60,.18)}
+    .btn-secondary{color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:760px}
+    .stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:18px;backdrop-filter:blur(7px)}
+    .stat .num{display:block;font-size:30px;font-weight:900;line-height:1;margin-bottom:8px}
+    .stat .label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.9)}
+    .hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:34px;padding:22px;backdrop-filter:blur(10px);box-shadow:0 24px 60px rgba(8,42,67,.28)}
+    .hero-card svg{display:block;width:100%;height:auto;border-radius:24px;background:linear-gradient(180deg,#d5f4ff 0%,#86dcf2 40%,#146a98 100%)}
+    section{padding:88px 0}.section-head{margin-bottom:30px}.pill{padding:10px 14px;border-radius:999px;background:#dff9ff;color:var(--deep);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.05em;border:1px solid #c7edf8}
+    h2{margin:12px 0 0;font-size:clamp(32px,4vw,52px);line-height:1;letter-spacing:-.045em}
+    .sub{margin:12px 0 0;max-width:760px;color:var(--muted);font-size:18px}
+    .grid-2,.uae-focus,.invest{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .card,.feature,.step,.impact-box,.map-card,.city-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card{padding:28px}.card h3,.city-card h3{margin:0 0 12px;font-size:30px}
+    .icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(180deg,#e5faff,#b8eefb);font-size:28px;margin-bottom:14px}
+    .card p,.city-card p,.feature p,.step p,.impact-box p{margin:0;color:var(--muted);font-size:16px}
+    .feature-grid,.steps,.impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .feature,.step,.impact-box,.city-card,.map-card,.contact-card{padding:24px}
+    .feature{position:relative;overflow:hidden}.feature:before{content:"";position:absolute;left:0;top:0;height:6px;width:100%;background:linear-gradient(90deg,var(--cyan),var(--blue))}
+    .feature h4,.step h4{margin:0 0 8px;font-size:22px}
+    .process,.impact{background:linear-gradient(180deg,#f5fbff 0%,#ebf8fd 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .step-number{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(180deg,var(--blue),var(--deep));color:#fff;font-weight:900;margin-bottom:14px}
+    .impact-box strong{display:inline-block;margin-bottom:12px;font-size:13px;color:var(--deep);text-transform:uppercase;letter-spacing:.07em;background:#e9f8fe;border:1px solid #cfeff8;border-radius:999px;padding:8px 11px}
+    .map-card svg{width:100%;height:auto;display:block;background:linear-gradient(180deg,#eefaff,#dcf5fd);border-radius:24px}
+    .city-card{display:flex;flex-direction:column;justify-content:center}
+    .badge-row{display:flex;gap:10px;flex-wrap:wrap}.badge{padding:10px 12px;border-radius:14px;background:#effbff;border:1px solid #d4eef8;color:var(--deep);font-weight:700;font-size:14px}
+    .checklist{margin:18px 0 0;padding:0;list-style:none}.checklist li{position:relative;padding:13px 0 13px 34px;border-bottom:1px solid #ebf4f9;font-size:16px}.checklist li:before{content:"✓";position:absolute;left:0;top:13px;font-weight:900;color:#0ba970}
+    .contact-card{background:linear-gradient(180deg,#1268a4,#0b395d);color:#fff;border-radius:30px;box-shadow:0 20px 50px rgba(8,42,67,.22)}
+    .contact-card h3{margin:0 0 10px;font-size:34px}.contact-card p{margin:0 0 14px;color:rgba(255,255,255,.92)}
+    .contact-row{display:grid;gap:12px;margin-top:18px}.contact-item{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px 15px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;margin-top:18px;padding:15px 18px;border-radius:18px;background:var(--gold);color:#12324f;text-decoration:none;font-weight:900}
+    footer{padding:32px 0 48px;color:var(--muted);text-align:center;font-size:14px}
+    @media (max-width:1040px){.hero-grid,.grid-2,.invest,.uae-focus{grid-template-columns:1fr}.feature-grid,.impact-grid,.steps,.stats{grid-template-columns:1fr 1fr}}
+    @media (max-width:720px){.nav-links{display:none}.feature-grid,.impact-grid,.steps,.stats{grid-template-columns:1fr}section{padding:72px 0}.hero-grid{padding:40px 0 90px}.brand-name{font-size:26px}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <div class="brand-mark"></div>
+          <div>
+            <div class="brand-name">Aqua<span>Sol</span></div>
+            <div class="brand-tag">Solar Desalination Solutions</div>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#why">Why AquaSol</a>
+          <a href="#process">How It Works</a>
+          <a href="#uae">Abu Dhabi</a>
+          <a href="#invest">Invest</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Clean Water • Renewable Energy • Social Impact</div>
+        <h1>Turning Sunlight Into Fresh Water</h1>
+        <p class="lead">AquaSol creates solar-powered desalination pods that convert seawater into clean drinking water for coastal and water-scarce communities, starting from Abu Dhabi and scaling globally.</p>
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">Explore AquaSol</a>
+          <a href="#invest" class="btn btn-secondary">Partner With Us</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">100%</span><span class="label">Solar Powered</span></div>
+          <div class="stat"><span class="num">Modular</span><span class="label">Scalable Pod Design</span></div>
+          <div class="stat"><span class="num">Abu Dhabi</span><span class="label">Base of Operations</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <svg viewBox="0 0 780 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of AquaSol desalination pods at sea">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#dff7ff"/><stop offset="100%" stop-color="#8bddf1"/></linearGradient>
+            <linearGradient id="seaGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#2b9acc"/><stop offset="100%" stop-color="#0b4f7f"/></linearGradient>
+            <linearGradient id="panelGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#165f97"/><stop offset="100%" stop-color="#102f57"/></linearGradient>
+          </defs>
+          <rect width="780" height="580" fill="url(#skyGrad)"/>
+          <circle cx="620" cy="90" r="54" fill="#ffd155"/>
+          <path d="M0 330 C90 310, 170 350, 260 330 S 430 350, 540 330 S 680 352, 780 332 L780 580 L0 580 Z" fill="url(#seaGrad)"/>
+          <g transform="translate(170 205)">
+            <ellipse cx="220" cy="170" rx="205" ry="42" fill="#083954" opacity="0.22"/>
+            <path d="M35 150 L118 60 Q220 -8 322 60 L405 150 Q342 184 220 188 Q98 184 35 150 Z" fill="#fafdff"/>
+            <path d="M106 130 L155 78 Q220 28 285 78 L334 130 Q285 150 220 151 Q155 150 106 130 Z" fill="url(#panelGrad)"/>
+            <g stroke="#98d6fb" stroke-width="4" opacity="0.92">
+              <line x1="131" y1="122" x2="180" y2="82"/><line x1="175" y1="140" x2="210" y2="68"/>
+              <line x1="224" y1="140" x2="255" y2="68"/><line x1="263" y1="122" x2="307" y2="88"/>
+              <line x1="140" y1="98" x2="301" y2="98"/><line x1="120" y1="114" x2="321" y2="114"/>
+            </g>
+          </g>
+          <g transform="translate(42 278) scale(0.58)">
+            <ellipse cx="220" cy="170" rx="205" ry="42" fill="#083954" opacity="0.15"/>
+            <path d="M35 150 L118 60 Q220 -8 322 60 L405 150 Q342 184 220 188 Q98 184 35 150 Z" fill="#fbfdff"/>
+            <path d="M106 130 L155 78 Q220 28 285 78 L334 130 Q285 150 220 151 Q155 150 106 130 Z" fill="url(#panelGrad)"/>
+          </g>
+          <g transform="translate(495 280) scale(0.58)">
+            <ellipse cx="220" cy="170" rx="205" ry="42" fill="#083954" opacity="0.15"/>
+            <path d="M35 150 L118 60 Q220 -8 322 60 L405 150 Q342 184 220 188 Q98 184 35 150 Z" fill="#fbfdff"/>
+            <path d="M106 130 L155 78 Q220 28 285 78 L334 130 Q285 150 220 151 Q155 150 106 130 Z" fill="url(#panelGrad)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill">The Challenge</span>
+        <h2>Water scarcity needs a smarter response</h2>
+        <p class="sub">Many coastal and arid regions struggle with limited freshwater resources. Traditional desalination plants are effective, but expensive, energy-intensive, and difficult to scale quickly for smaller communities.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="icon">🌍</div>
+          <h3>The Problem</h3>
+          <p>Communities need reliable drinking water, but current infrastructure often demands large budgets, long timelines, and heavy energy use. This leaves many smaller coastal communities underserved.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💧</div>
+          <h3>Our Solution</h3>
+          <p>AquaSol uses modular solar-powered desalination pods that float or deploy near coastal areas. Each pod is designed for efficient water production, gradual expansion, and lower environmental impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill">Why AquaSol</span>
+        <h2>Built for impact, designed for scale</h2>
+        <p class="sub">AquaSol combines clean energy, water innovation, and social entrepreneurship into one practical and memorable solution.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature"><h4>Clean Water Access</h4><p>Transforms seawater into fresh drinking water for people living in water-stressed areas.</p></div>
+        <div class="feature"><h4>Solar Powered</h4><p>Runs on renewable energy to reduce operating costs and environmental impact.</p></div>
+        <div class="feature"><h4>Modular System</h4><p>Easy to deploy, easy to replicate, and easy to scale as demand grows.</p></div>
+        <div class="feature"><h4>Global Potential</h4><p>Relevant for coastal cities, islands, remote communities, tourism projects, and NGOs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill">How It Works</span>
+        <h2>From seawater to safe drinking water</h2>
+        <p class="sub">AquaSol turns a complex process into a simple system that communities can understand and trust.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><h4>Capture Sunlight</h4><p>Solar panels generate the energy needed to operate the desalination system.</p></div>
+        <div class="step"><div class="step-number">2</div><h4>Filter Seawater</h4><p>Seawater enters the pod and moves through a desalination process to remove salt and impurities.</p></div>
+        <div class="step"><div class="step-number">3</div><h4>Store Clean Water</h4><p>Fresh water is collected for community use, emergency supply, or distribution networks.</p></div>
+        <div class="step"><div class="step-number">4</div><h4>Scale by Adding Pods</h4><p>More units can be added over time without building an entirely new mega-facility.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="impact">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill">Impact</span>
+        <h2>Environmental, social, and business value</h2>
+        <p class="sub">AquaSol is not just a product. It is a sustainable model that creates value for communities, partners, and investors.</p>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-box"><strong>Environmental Impact</strong><p>Reduces dependence on high-energy desalination systems by integrating solar power into water production.</p></div>
+        <div class="impact-box"><strong>Social Impact</strong><p>Improves access to clean water in vulnerable regions and supports healthier, more resilient communities.</p></div>
+        <div class="impact-box"><strong>Business Opportunity</strong><p>Targets a growing market across coastal regions, resorts, islands, governments, and sustainability-focused organizations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="uae">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill">Local Relevance</span>
+        <h2>Rooted in Abu Dhabi</h2>
+        <p class="sub">AquaSol starts in Abu Dhabi, where water security, sustainability, and innovation already shape the region’s future. That makes it the perfect place to pilot and refine the concept.</p>
+      </div>
+      <div class="uae-focus">
+        <div class="map-card">
+          <svg viewBox="0 0 620 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized Abu Dhabi and UAE map graphic">
+            <rect width="620" height="420" fill="#ecfbff"/>
+            <path d="M108 262 C155 210, 220 188, 292 175 C360 163, 421 174, 502 147 C528 160, 544 188, 536 213 C514 238, 470 238, 442 250 C386 273, 360 313, 307 324 C252 335, 180 325, 134 303 C117 292, 108 279, 108 262 Z" fill="#9ed9b6" stroke="#499a77" stroke-width="4"/>
+            <circle cx="340" cy="238" r="11" fill="#0e4f7d"/>
+            <path d="M342 238 L432 180" stroke="#0e4f7d" stroke-width="3" stroke-dasharray="7 7"/>
+            <rect x="430" y="136" width="128" height="82" rx="18" fill="#ffffff" stroke="#cfe7f3"/>
+            <text x="446" y="168" font-size="22" font-family="Arial" font-weight="700" fill="#12324a">Abu Dhabi</text>
+            <text x="446" y="196" font-size="15" font-family="Arial" fill="#5f7b92">Launch location for</text>
+            <text x="446" y="216" font-size="15" font-family="Arial" fill="#5f7b92">AquaSol pilot projects</text>
+            <circle cx="95" cy="80" r="34" fill="#ffd155"/>
+            <path d="M0 355 C100 332, 180 365, 280 350 S 470 372, 620 345 L620 420 L0 420 Z" fill="#70d8ee"/>
+          </svg>
+        </div>
+        <div class="city-card">
+          <h3>Designed for hot, coastal realities</h3>
+          <p>Abu Dhabi provides a strong testing ground because it combines coastal access, high solar potential, and a real need for sustainable water innovation. AquaSol is built with this environment in mind.</p>
+          <div class="badge-row">
+            <div class="badge">High Solar Potential</div>
+            <div class="badge">Coastal Application</div>
+            <div class="badge">Water Security Focus</div>
+            <div class="badge">Innovation Ecosystem</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <div class="container invest">
+      <div>
+        <span class="pill">Investment</span>
+        <h2 style="margin-top:12px;">Partner with AquaSol</h2>
+        <p class="sub">AquaSol offers a compelling mix of sustainability, innovation, and practical market fit. It is a clean-water concept with the kind of story, design, and relevance that competitions and investors remember.</p>
+        <ul class="checklist">
+          <li>Growing need for desalination in coastal and arid regions</li>
+          <li>Renewable-powered system with lower environmental impact</li>
+          <li>Modular structure that supports phased growth</li>
+          <li>Strong alignment with SDG 6, SDG 7, and SDG 9</li>
+          <li>Relevant to governments, NGOs, tourism projects, and remote communities</li>
+        </ul>
+      </div>
+      <div class="contact-card">
+        <h3>Let’s Build the Future of Water</h3>
+        <p>AquaSol is based in Abu Dhabi and focused on sustainable desalination for real-world communities.</p>
+        <div class="contact-row">
+          <div class="contact-item"><strong>Email</strong><br/>aquasoluae@gmail.com</div>
+          <div class="contact-item"><strong>Location</strong><br/>Abu Dhabi</div>
+          <div class="contact-item"><strong>Focus</strong><br/>Solar desalination pods for coastal and water-scarce regions</div>
+        </div>
+        <a href="mailto:aquasoluae@gmail.com" class="cta">Contact AquaSol</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>AquaSol © 2026 • Turning Sunlight Into Fresh Water • Abu Dhabi</footer>
+</body>
+</html>
